@@ -72,6 +72,4 @@ The final model is an average-probability ensemble of:
 - RandomForestClassifier
 - LogisticRegression
 
-## Notes for GitHub submission
 
-Do not upload large data files or generated outputs unless required by the teacher. The `.gitignore` file already excludes `data/*.csv` and `outputs/*.csv`.
